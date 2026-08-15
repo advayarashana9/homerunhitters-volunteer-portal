@@ -1,2 +1,20 @@
-# homerunhitters-volunteer-portal
-Volunteer sign-up management and AI-powered anti-flake assistant to eliminate no-shows and streamline admin operations for Homerun Hitters. Built with React and Gemini AI, it predicts volunteer attendance risk, automates personalized reminders, and manages standby backups.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/7b34020c-3b79-41b4-b4f7-20a6bbd5fdbe
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

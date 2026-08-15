@@ -1,0 +1,6 @@
+{
+  "name": "Homerun Hitters Volunteer Portal",
+  "description": "Volunteer sign-up management and AI-powered anti-flake assistant to eliminate no-shows and streamline admin operations for Homerun Hitters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
